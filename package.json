@@ -251,7 +251,7 @@
     "react": "^18.x",
     "react-dom": "^18.x",
     "react-redux": "^9.2.0",
-    "react-router-dom": "^7.18.2",
+    "react-router-dom": "^7.18.7",
     "react-toastify": "^11.x",
     "redux": "^5.x",
     "redux-observable": "^2.0.0-rc.2",
