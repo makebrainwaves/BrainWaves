@@ -265,7 +265,7 @@
     "react": "^18.x",
     "react-dom": "^18.x",
     "yauzl": "^3.2.1",
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.2.1",
     "@grpc/grpc-js": "^1.13.6"
   },
   "engines": {
