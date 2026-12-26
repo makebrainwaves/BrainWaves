@@ -243,7 +243,7 @@
     "muse-js": "^3.1.0",
     "node-labstreaminglayer": "^0.3.0",
     "node-llama-cpp": "^3.21.1",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "pathe": "^2.0.3",
     "plotly.js-cartesian-dist": "^3.7.0",
     "pyodide": "^0.29.3",
